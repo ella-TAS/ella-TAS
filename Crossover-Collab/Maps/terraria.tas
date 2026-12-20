@@ -1,4 +1,4 @@
-RecordCount: 12103
+RecordCount: 12167
 
 console load CrossoverCollab/1-Submissions/Terraria
    1
@@ -1478,7 +1478,8 @@ EndRepeat
   30
   11
    2,PE
-  74,D
+  24
+  59,D
    1,R,D
    1,R,J
    6,R
@@ -1516,8 +1517,10 @@ EndRepeat
    9,R
    2,R,K
   10,R,J
-   1,R,X
-   4
+   1,R
+   1,J,X
+   2,J
+   1
    2,K
    1
   11,L,J
@@ -1592,8 +1595,9 @@ EndRepeat
   11,L
    1,L,J
   14,L
-   6,L,J
-  30,L,D
+  20,L
+   1,L,J
+  15,L
    1,L,J
   14,L
    1,L,J
@@ -1601,12 +1605,13 @@ EndRepeat
    3,L,J
    5,L
    2,L,K
-  10,L
-   5,L
-  13
+  16,L
+  12
    1,R,X
    4,R
-   7,L
+   4,L
+   1
+   5,L
   11,L,J
    5,L
    3
@@ -3667,4 +3672,4 @@ SaveAndQuitReenter
    6,J,G
    3,L
 
-ChapterTime: 9:20.048(32944)
+ChapterTime: 9:20.252(32956)
