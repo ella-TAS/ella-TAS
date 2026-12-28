@@ -1,7 +1,7 @@
 # CrossoverCollab
 # https://gamebanana.com/mods/637482
 
-RecordCount: 4458
+RecordCount: 4555
 
 console load CrossoverCollab/1-Submissions/vvvvvv
    1
@@ -563,31 +563,35 @@ EndRepeat
    5,L,J
   20,L,U
    1,L
-  28,L
+  29,L
+  10,L
+   1
+  19,L
+   1,L,D
+   7,L
+   6,R
+   1,D,J
+   1,K
    1,L
-  41,L,D,J
-  25,R,U
-   3,R,U
    2,L,U
-  24,L
-   7,R
-  90,R,J
-   1,R,D,K
+   2,R,U
+   5,R,U,J
+  85,R
+   1,R,D,J
    9,L,D
   10,R,D
-  13,R
-  18
+  15
+  44,R,J
+  30,R,K
+  10,R,U,J
    5,R
-  25,R,J
-  33,R,K
-  13,R,J
-  10,R,D,K
-   7,R
-  21,L,U,J
-  20,L
-   1
-   1,L
-  11,L,J
+   7,R,J
+   3,R,D
+   2,R
+   3,R,U,J
+  18,L,U
+  22,L
+  12,L,J
   11,L,K
   34,L,J
   16,R
@@ -790,7 +794,7 @@ EndRepeat
   15,R,K
    9,R,J
    6,L
-  91
+  82
   52,R
   10,R,J
   11,R,K
@@ -1048,7 +1052,7 @@ EndRepeat
   21,R
   93,R,J
    6,L
-  88
+  91
   99,R
  105,R,J
   99,R,K
@@ -1325,4 +1329,4 @@ EndRepeat
   33,R,U
  165
 
-ChapterTime: 6:37.375(23375)
+ChapterTime: 6:36.287(23311)
