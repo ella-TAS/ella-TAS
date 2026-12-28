@@ -1,59 +1,65 @@
-# CrossoverCollab
-# https://gamebanana.com/mods/637482
-
-RecordCount: 2252
+RecordCount: 2311
 
 console load CrossoverCollab/1-Submissions/pointside
    1
 
 #Start
-  80
-
 #lvl_z00 - New Files
-  14,R,Z
+  80
+   4,Z
    1,R,J
-  14,R,D,X
-   1,R
+   7,R
+  12,R,J
    1,N
-  10
+  11
 
 #lvl_a00 - Celestris
-   9
-   5,L,X
- 103
-   6,U,X
-   3
+   8
+  15,L,X
+  93
+   9,U,X
   15,U,J
    8,R,U,J
-   6,R,D,X
-   4,R
+  10,R,D,X
    8,L,J
-   6,L,D,X
-  16,L,D
+  21,L,D,X
+   1,D
   26,L,D,J
   17,L,K
   26,R
-   6,U,X
-  12,L,U
-   6,L,X
-   7,L
+  18,U,X
+   3,L
+  10,L,C
   20,L,J
-   6,L,D,X
-   4,L,D
-  22,R,J
-   6,L,U,X
-  10,L,U
+  11,L,D,X
+  21,R,J
+  16,L,U,X
   20,R
-   6,D,X
-  36
-   6,L,X
-  18,R
-   6,R,Z
-   6,R
+  21,D,X
+  21
+   9,L,X
+  15,R
+  12,R,Z
    6,L,J
-   6,L,D,X
-   9,L
-  10,L,J
+  17,L,D,X
+   8,L,J
+***S
+  23,L
+   1
+***
+   9,J
+   2,R,J
+  11,R,D,X
+   1,L,J
+   3
+  14,L,D,X
+   2,R
+  15,L,U,C
+  98
+
+
+
+
   48,L
    6,L,Z
    8,L
