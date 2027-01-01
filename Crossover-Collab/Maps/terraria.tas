@@ -1,4 +1,4 @@
-RecordCount: 14840
+RecordCount: 17043
 
 console load CrossoverCollab/1-Submissions/Terraria
    1
@@ -8,8 +8,7 @@ Set XaphanHelper.SelectItem G
 
 #Start
  190
-#spinner cycle for Crimson4-08
-   2
+
 #lvl_Forest4+00 (0)
    5,R
    1,R,J
@@ -368,12 +367,11 @@ EndRepeat
    2,K,G
    1,R,K
 
-## DASH
+# DASH
   59
    1,O
   30
 
-# -5f
    6,R,K
    2,L,K
    1,J,G
@@ -642,45 +640,65 @@ EndRepeat
    1,L,K,G
    2,L,J,G
    6,L
-  34,L,J
-  14,L,D
-Repeat 4
-   1,L,J
-  10,L
-EndRepeat
-   4,L,J
-   8,J
-  12,K,G
-   9,J,G
-   6,J
-   3,R,J
-   3,L,J
-   3,L
-  35,L,J,G
-  14,L,D
-   6,L,J
-   1,L
-   1,L,K,G
-   1,L,J,G
-   9,L
-   1,L,J
-  22,L
+  12,L,J
+  33,L,D
    2,L,J
-   3,L
-  11,L,K,G
-   9,K
-   1,J,G
-  20,L,K,G
-  15,L
-   3,L,D
+   1,L,K,G
+   2,L,J,G
+   6,L
+   1,L,J
+   7,L
+   1,L,J
+   2,L
+   1,J
+   8,L,J
+   1,J
+   1,L,J
+   4,J
+  12,K,G
+  12,J,G
+   4,K,G
    1,L,J,G
-  23,L
+  29,L,D
+   1,L,J
+   5,L
+   1
+   1,L,J
+   1,L,J
+   2,L
+   1,L,D,J
+   1,L,K,G
+   1,L,J,G
+   3,J
+   5,L,J
+   1,J
    3,L,J
    1,L,K,G
-  13,L,J,G
-   3,J
-  10,K
-   3,R,K
+   1,L,J,G
+  12,L
+   1,L,J
+  14,L
+   4,L,J
+   4,L,K,G
+   4,K
+   1,L,K
+   8,K
+   1,J,G
+   1
+  12,L,K,G
+   3,L
+   2
+   2,L,K
+  19,L
+   1,L,J,G
+  16,L
+   1,L,J
+   8,L
+  23,L,K,G
+   1,J
+   7,L,J
+   2,R,J
+   1,R
    8,L,X
   11,L,J,G
    5,L
@@ -702,19 +720,23 @@ EndRepeat
    3,L,D,J
    1,J
    3,L,K,G
-  11,L,J,G
-  11,L,K,G
-   4,L
-   4,L,J,G
-   1,R,J
-   2,L,J
-   8,L
-   1,L,D,J
-   1,L,K,G
    1,L,J,G
+   1,L
+   2,L,J,G
+   7,L
+   1,J
+   6,L,J
+   2,L
+   8,L,K,G
+   2,K
+   1,L,K
+   1,K
+   4,L,K
+   1,L,J,G
+   5,L,K,G
+   7,L
+  11,L,J
   11,L
-  12,L,J
-  12,L
   40
 
 #lvl_Forest4-07
@@ -774,130 +796,176 @@ EndRepeat
    6,L,K,G
    2,L
    7,L,J,G
-  11,L
+   5,L
    2,L,J
-  79,L,D,X
-  43
-
-#lvl_Crimson4-08
-  15,L,D
-  42,D
-  13,L,J
-  24,L,U,X
+   5,L
+   5,L
   29,L,J
-  25,R,U,G
-   1
-  10,R,D,G
- 115,R,G
-  15,R,U,G
-   3,R,D,G
-   1,K,G
-   3,R
-   1,R,J,G
-   1,K,G
-   1,K
-   1,S
-  10,C
-   5,L,D,X
-StunPause
-   8,L
-EndStunPause
-   1,R,J,G
-   7,L
-  40
-
-#lvl_Crimson4-09
-   9,L
-StunPause
-   1,L
-   1,D
-   4,L,D
-   7,L
-EndStunPause
-StunPause
-  12,L
-EndStunPause
-   5,L
-   4,R,D
-   1,R,J
-   3,R
-  15,L,D,X
-   9,R,D
-   6,L,D
-  10,L
-   5,L,K,G
-   9,L,J,G
-   1,R
-   6,L
-   1,L,J
-   4,L,K,G
-   1,K
-   5,L,J,G
-   9,L
-   1,L,J
-   5,L,K,G
-   3,L
-  40,K
-
-#lvl_Crimson4-10
-   3,L,K
-   3,L
-   3,L,J
-   7,L
-   1,L,J
-  33,L,D
-  25,L,D,X
-  14,L,U,C
-   2,L,K,G
-  31,L,D
-   4,D,K
+  15,U,X
+  14,L
+   1,G
    1,J,G
-   1,R,J
-  18,L,J
-   2,R,K,G
-   6,L,K
-   2,R,K
-   1,L,K
-   2,R
-   4,R,K
+   6,R,J
+   3,L,J
+   6,L,K,G
+   1,J,G
+   2,L
+   1
+   1,L
+   2
    1,R
+   6,R,D,J
+   9,L,K,G
    1,J
-  12,L,K,G
-   4,L
+   1,K
+   9,R,K
+   2,R
+  13,R,U,Z
+   1,L
+   1,J,G
+   4,R,J
+   1,L,K,G
+   5,L,J,G
+   1,K,G
+   1,R,K
+   6,L,K
    4,L,J,G
-   5,L
-   2,L,J
-   3,L,K
-  12,L,D
-   1,D
-   1,L,D
-   4,L,K,G
-   9,L
-   9,L,D,J
-  14,L,D,X
+   7,L
+  10,L,D,X
+  18,R,J
+   9,U,Z
+  12,R,J
+  12,L,K,G
+   5,L,J,G
+   7,L
+# terrible manip
+   3
+   1,L
+   1
+   1,G
+   3
+   1,L
+   1,G
+   1
+   1,G
+   2
+   3,L
+   1,G
+   1
+   1,G
+#
+   9,L,K,G
+   8
+   2,J
+   3
+   3,R
+   7,R,Z
    1,L,J
-  19,L,D,X
+   1
+   1,L,K,G
+   1,K
+   1,L,J,G
+   1,L
+   1
+   4,L
+   1,L,J
+   1,L
+   1,L,J
+   2,L
+   2,L,J
+  15,L,D,X
    1,L,J
   15,L,D,X
-   2,D
-  12,L,D
+   7,L
+   1,L,J,G
+   3,L
+   1,L,J
+   1,L
+   1,L,J
+   1,L
+   1,L,J
+   2,L
+   9,L,D,X
+   1,L,J,G
+   6,L
+   4,L,J
+   4,L
+   8,L,D,X
+   1,L,J,G
+   3,L
+   1,L,J
+   1,L
+   1,L,J
+   2,L,K
+   5,L
+   7,L,D,X
+   1,L,J,G
+   4
+   1,J
+   1
+   1,L,J
+   6,J
    2,L,J
-  11,L,X
+   2,L
+  10,L,K,G
+   2,K
+  12,L,J,G
+   3,L,K,G
+   3,L,J,G
+   7,L
+## more speed
+#   11,L,U,C
+#    1,L,J,G
+#    1,L
+#    1,L,K,G
+#    1,L,K
+#    1,L,J,G
+#    2,L
+#    2,L,K,G
+#   99,L
+##
+   8,L,U,C
+   1,L,J,G
+   2,J
+   2,L,J
+   2,L
    1,L,K,G
-   9,L
+   1,L
+   2,L,J,G
+   1,L
+   2,L,J,G
+   7,L
+   2,L,J
+  17,L,D,X
+   1,L,J
+  15,L,D,X
+   6,L
+  44,L,D
+   4,L,J
+  15,L,D,X
+  10,L
+   5,L,D
+   9,L,J
+  15,L,D,X
+   4,L
+  13,L,J
+  15,L,D,X
+  89,L
+  16,L,D
   40
 
 #lvl_Dungeon4-11 (0)
-   2,L
-   2,L,J
-  12,L,X
-   1,L,K,G
-  13,L,J,G
-   6,L
+ 118,L,D
+   3,L,J
+   5,L,Z
    1,L,J
-   3,L
-   1
-   3,L
+   5,L,K,G
+   2,L,J,G
+  11,L
+# very lazy resync +1f at least
+   1,L,J
+   1,L
+   2
   11,L,D,X
    1,L,J
    6,L
@@ -1189,7 +1257,6 @@ EndRepeat
   10,R,U,X
    1,R,J,G
   10,R
-
    4,R,D,J
    2
    3,K
@@ -3170,17 +3237,11 @@ EndRepeat
    1,L,J
    1,L,K,G
   17,L
-
    2,L,J
   20,L,Z
    1,L,J
   15,U,X
    1,L,J,G
-
-
-
-
-# - almost 200f
    3,L
    7
    1,PE
@@ -3230,8 +3291,6 @@ EndRepeat
    5,L,K,G
    4,L
    3,L
-#  - more than 200f
-# this is terrible, can probably save like 40f on setup
    4,L,Z
    1,L,J
    8,L
@@ -3291,212 +3350,9 @@ EndRepeat
    3,L
   35,L,J
   61,L,D
-#8:18.355(29315)
    4,L,Z
    1,L,J
    2,L
-
-
-
-
-
-
-
-
-
-# orig
-#    2,L
-#    1
-#    6,L
-#    6,L,Z
-#    1,L,J
-#    7,L
-#    1,L,J
-#   14,L,D,X
-#    1,L,J
-#   15,L,D,X
-#   31,R,D
-#    6,D
-#    2
-#    1,R
-#    6,R,Z
-#    1,L,J
-#    3,L,K,G
-#    9,L,J,G
-#    1,L,K,G
-#    7,L
-#    1,L,K
-#    7,L
-#   51,L,J
-#    1,L,D
-#    1,L
-#    1,L,D
-#   30,L,U,X
-#   12,L,K,G
-#   12,L,J,G
-#    1,K,G
-#    3,L,K
-#    5,K
-#    1,L,K
-#    1,R,K
-#    1,L,K
-#   11,L,J,G
-#    2,L
-#    4,L,J,G
-#    1,R,J
-#    5,R
-#    2
-#    7,L,Z
-#    1,L,J
-#    6,L
-#    1,L,J
-#    5,L,D,X
-#   13,G
-#    1,L,J
-#    7,L
-#    1,R
-#   18,L,D,X
-#    2,L
-#   11,L,D,J
-#   88,L,J
-#   37,L,U,X
-#   12,L,J,G
-#   12,L,K,G
-#    1,L,J,G
-#    3,R,J
-#    3,L,J
-#    7,L
-#    4,Z
-#    2,L,J
-#    2
-#    6,L
-#    1,L,J
-#   14,L,D,X
-#    1,L,J
-#   22,L,D,X
-#    1,L,J
-#    7,L,K,G
-#    2,L
-#   15,L,D,X
-#   28,L,J
-#   16,L,U,X
-#   12,L,J,G
-#   12,L,K,G
-#    8,J,G
-#    1,L,J
-#    1,R,J
-#    1,L,J
-#   13,L,K,G
-#    2,L,J,G
-#    3,R,J
-#    1,L,J
-#    7,L
-#   10,L,Z
-#    4,L,J
-#    7,L,K,G
-#    1,L
-#   15,L,D,X
-#    1,L,J
-#   15,L,D,X
-#    4,L,J
-#    5,L,D,X
-#    1,L,J,G
-#   12,L
-#    5,L,D,J
-#    2,R,J
-#    2,L,J
-#    1,R,J
-#    8,K,G
-#    8,U,X
-#    1,L,J
-#    1,L,K
-#    7,L
-#    9,L,Z
-#    1,L,J
-#    7,L
-#    1,L,J
-#   15,L,D,X
-#   10,L,D
-#   15,L,Z
-#    1
-#   19,R,J,G
-#   12,R,K,G
-#   12,R,J,G
-#    1,R,K,G
-#    2,L,K
-#    1,R,K
-#    7,R
-#    1,R,D,J
-#    1,J
-#   14,L,D,X
-#  111,L,J
-#   26,L,X
-#    4,Z
-#    1,L,J
-#    3,L
-#    1,L,K,G
-#    9,L
-#   11,L,J
-#   17,L,D,X
-#   17,L,J
-#   14,L,U,X
-#   10,L,J,G
-#    2,L
-#    1,L,K,G
-#    3,R,K
-#    2,L,K
-#    7,L
-#    4,Z
-#    1,L,J
-#    6,L
-#    4,L,J
-#    2,L
-#   14,L,U,X
-#    7,L,J,G
-#    7,L
-#    6,L,Z
-#    1,L,J
-#    7,L
-#    1,L,J
-#   14,L,D,X
-#   16,L,J
-#   21,L,D
-#   14,L,Z
-#    1,L,J
-#   14,L,D,X
-#    1,L,J
-#   14,L,D,X
-#    8,L,J
-#   11,L
-#   14,L,Z
-#    8,L,J
-#    1,L
-#   14,L,U,X
-#    4,L,J,G
-#    7,L
-#    6,R,Z
-#    1,L,J
-#    4
-#    3,L
-#    1,L,D,J
-#   14,L,D,X
-#    1,L,J
-#   15,L,D,X
-#    7,L
-#    1,L,J
-#   33,L,D,X
-#   26,L
-#    1,L,J
-#    2,L
-#   10,L,D,X
-#   17,L,J
-#   15,L,D,X
-# #8:25.750(29750)
-# # resync after this
-#    3,L,J
-
-
-
    1,S,N
    1,D,J
   72,O
@@ -3631,7 +3487,6 @@ EndRepeat
    2,R
    1,R,J,G
    7,R
-
    4,R,J
    8,J
   16,U,X
@@ -3669,84 +3524,38 @@ EndRepeat
    8,R
   14,U,X
   10,R,J
+
 # DRONE TELEPORT
   59
+# +66f ne s+q (but dynamite works)
    1,O
-   1,S
-   1,U
-   1,F,
-   1,U,O
-# s&q lets us exit earlier
-SaveAndQuitReenter
+  30
 
-  39
-   2,R,J
-  15,R,D,X
-  27,L,D
+   1,S
+   1,D,J
+  72,O
+   1
+  14,PE
+   1,D
+  28,R,G
+  25,D,G
+  10,L,D,G
   40
 
 #lvl_Underworld (1)
-  32,L,D
-  12,D
-
-# -20f
-   4,L,Z
+  30,L,D,G
+   9,D,G
+   1,D
+  14,R,D,X
    1,L,J
-  54,L,D
-  18,D
-   4
-   1,L,D
-   1,L
-   7,L,Z
-   1,L,J
-   6,L
-   1,L,J
-   5,L,D,X
+   8,L,D,X
   13,L,G
-   9,L,K,G
-   3,L,G
-   1,R
+  68,L,J,G
+   1,L
+  15,L,U,X
+  54,L,D,PEG
   15,L,D,X
-  26,L,J
-   7,J
-  11,L,K,G
-   1,L
-   8,L,J,G
-   1,L
-   3,L,K,G
-   1,J
-   1,K
-  21,R,K
-  20,R,U,Z
-   2,L,J,G,PEG
-   7
-
-# orig
-#   14,L,Z
-#    1,L,J
-#   74,L,D,X
-#   12,L,Z
-#    1,L,J
-#    7,L
-#    1,L,J
-#   14,L,D,X
-#   10,L,J
-#   27,L
-#   14,L,X
-#   12,L,J
-#   12,L,K,G
-#   12,L,J,G
-#   11,L,K,G
-# #8:47.153(31009)
-#    1,J,G
-#    1,R,J
-#    1,K
-#   23,R,J
-#   19,R,U,Z
-#    2,L,K,G,PEG
-#    7
-#8:48.190(31070)
-
+   8,L
    2,PE
   85
    6,L,J
@@ -3754,191 +3563,141 @@ SaveAndQuitReenter
    1,L,J
    1,L
    7,L,PE
-##
-#   10,L,D,X
-#    1,L,J
-#    4,L
-#   14,L,D,X
-#    1,L,J
-#    1,L
-#Repeat, 5
-#   14,L,D,X
-#    1,L,J
-#EndRepeat
-#    9,L,D,X
-#    2,L,J
-#    9,L
-#    1,L,G
-#   10,R,G
-#    2,R,U,G
-#   36,R,G
-#   72,L,G
-#    4,R,Z
-#    1,L,J
-#    1,L,K,G
-#    1,L,J,G
-#    1,L,K,G
-#   17,L,D
-#   16,L,D,J
-#   14,L,U,X
-#    1,R,K,G
-#    3,R,K
-#    5,L,K
-#    1,R,K
-#   12,L,K
-#    4,J,G
-#    2,L
-#    1,L,J,G
-#    1,L
-#    1
-#    1,L
-#    1
-#    1,L
-#    2
-#    1,R
-#    2
-#    2,L,G
-#   20,R,G
-#   45,L,G
-#    1,L
-#    1,L,K,G
-#    1,L,J,G
-#    1,L,K,G
-#    1,L,J,G
-#    9,L,J
-#   15,L,D,X
-#    1,L,J
-#   31,L,D,C
-#    6,L,J
-#   15,L,D,X
-#   99,L
-
-##
   10,L,D,X
    1,L,J
    4,L
   14,L,D,X
    1,L,J
-   5,L
-  18,R
-   2,PE
-  75
-   1,PE
-   1,S,N
-   1,D,J
-  72,O
-
-   4,C
-  10,L,J
-   3,J
-   4,R,K,G
-   7,L
-   1,R,J
-  13,J
-  17,U,X
    1,L
-   1,J,G
-   3,R,K
-   7,R
-  14,R,Z
+Repeat, 4
+  14,L,D,X
    1,L,J
-   7,L,D,X
-  13,G
-   6,L,J,G
-   2,L,G
-   1,R
+EndRepeat
+   9,L,D,X
+  13,L,J,G
+   3,L,K,G
+   5,L,G
+  11,L,D
+   1,G
+   9,R,G
+   5,R,U,G
+  24,R,G
+  46,L,G
+   3,L,D,G
+  12,L,G
+   3,L,U,G
+   1,L,G
+   1
+   1,L,J
+   1,L,K,G
+   1,L,J,G
+   1,L,K,G
+   1,L,J,G
+   1,J
+   5,L,X
+  17,J,G
+  16,L,K,G
+   1,R,K
+  14,L,U,X
    1,R,J,G
    7,L,J
-  15,L,D,X
-  12,L,J
-  15,L,D,X
-  11,L,J
-   3,L
-  15,L,D,X
-   9,L,J
-  15,L,D,X
-  34,L
-  12,L,J
-   5,L
-   1,L,K
-   2,L
-   1,L,K
-   4,L
-  14,L,X
-   3,L,J,G
-   9,L
-#8:57.591(31623)
-
+  12,L,K,G
+  49,L
+   1,L,D,PEG
+  27,L,D
    1,L,N
-  10,L,J
-   2,L
-  17,L,D,X
-   4,L
-  15,D,C,PEG
+   1,L,J
+  16,L
+  15,D,X
    1
-  14,PE
-  10,L,J,G
-   1
-  13,R
-   5
-   1,R
-  36
-  14,PE
-   4,R,J,G
-   8,J,G
+  14,G,PE
+   1,R,J,G
    1,K,G
-   9,R
-  17,R
-  18,R,D,X
-   4,L
-   4
-  14,PE
-   8,L,J,G
-   1
-   9,R,D,X
-   1,R,J,G
-   5,R
-  41
-  14,PE
-   7,J,G
-   1,D
-  15,R,D,X
-  13,R
-  17
-  14,PE
-   7,R,J,G
-   3,R
-   9,R,X
-  26,R
-   5,R,U,X
-   1,R,J,G
-   5,R
-   6
-  14,PE
-   7,G
-   1,L
-  11,R,U
-  19,U
+  11,L,K,G
+  14,L
+  15,R,X
   15
-   6,PE
-   8,U
-   1,U,D
-  18,U
-  28
-   5,U
-  14,U,PE
-   1,U,D
-  56,U
+   5,L
+  10
+  14,PE
+  12,L,J,G
+   1,K,G
+   1,R
+  26,R
+  15,R,D,X
+   4,R
+   2,L
+   1
+   1,L
+   2
+  14,PE
+   1,J,G
+   1,K,G
+   5,L,K,G
+   1,L
+  17,R
+  15,R,X
+   2,J
+   8,R
+   1
+   1,J
+  15
+  14,PE
+   7,L,J,G
+   1,L
+   1
+   1,J
+  25,R
+  15
   14,PE
    7,R,J,G
-   1,L
-  36,R,D,X
-   9,D
+   1,R,J
+   3,R,J
+  37,R,Z
+   1
+   1,G
+   1,J,G
+   1,R
+   1
+   1,R
+   1
+   1,R
+   3
   14,PE
+   7,L,G
+   1,L
+   5,R,X
    1,R,J,G
-  10,J,G
-   1,K,G
-   6,J,G
-   3,L
+   7,R
+   1,R,D
+   6,R,U
+  15,U
+   5,L,U
+   2,U
+   6
+   9,PE
+   5,U
+   1,D
+   5,R,U
+  10,U
+  30
+   1
+   2,U,PE
+  12,U
+   1,D
+  18,U
+  30
+   6,U
+  14,U,PE
+   7,R,J,G
+   1,L
+  15,R,D,X
+  28,D
+   2
+  14,PE
+  12,J,G
+   6,K,G
+   1,L
+   2,R
 
-ChapterTime: 9:09.508(32324)
+ChapterTime: 9:02.164(31892)
